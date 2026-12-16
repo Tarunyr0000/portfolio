@@ -71,11 +71,12 @@ toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smoot
 // ============ SCROLL REVEAL + COUNTER ============
 function countUp(el) {
   const target = Number(el.dataset.target);
+  const suffix = el.dataset.suffix || "";
   const steps = 40;
   let step = 0;
   const timer = setInterval(() => {
     step++;
-    el.textContent = Math.round((target * step) / steps);
+    el.textContent = Math.round((target * step) / steps) + suffix;
     if (step >= steps) clearInterval(timer);
   }, 30);
 }
