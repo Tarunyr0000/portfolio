@@ -11,12 +11,14 @@
 
   <!-- ============ NAVBAR ============ -->
   <header class="navbar" id="navbar">
-    <a href="#home" class="logo">Tarun<span>.</span></a>
+    <a href="#home" class="logo"><span></span></a>
 
     <nav class="nav-links" id="navLinks">
       <a href="#home" class="nav-link">Home</a>
       <a href="#about" class="nav-link">About</a>
+      <a href="#education" class="nav-link">Education</a>
       <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
       <a href="#projects" class="nav-link">Projects</a>
       <a href="#contact" class="nav-link">Contact</a>
     </nav>
@@ -87,10 +89,31 @@
           </div>
 
           <div class="stats reveal">
-            <div class="stat"><h3 data-target="2">0</h3><p>Projects Planned</p></div>
-            <div class="stat"><h3 data-target="5">0</h3><p>Technologies Learning</p></div>
-            <div class="stat"><h3 data-target="4">0</h3><p>Languages Spoken</p></div>
+            <div class="stat"><h3 data-target="2">0</h3><p>Projects</p></div>
+            <div class="stat"><h3 data-target="7" data-suffix="+">0</h3><p>Technologies</p></div>
+            <div class="stat"><h3 data-target="2">0</h3><p>Onsite-Internship</p></div>
             <div class="stat"><h3 data-target="2026">0</h3><p>BCA Graduate</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <h2 class="section-title reveal">My <span class="gradient-text">Education</span></h2>
+
+        <div class="education-wrap reveal">
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <span class="badge info">2023 – 2026</span>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline-org">Ramaiah Institute of Business Studies</p>
+            </div>
+            <ul class="timeline-meta">
+              <li>📍 Bangalore</li>
+              <li>📅 2023 – 2026</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -121,11 +144,79 @@
             <h3>Tools</h3>
             <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>PyCharm</span></div>
           </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon">🧠</div>
-            <h3>problem solving</h3>
-            <div class="tags"><span class="learning">DSA (learning)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal">Internship &amp; Training <span class="gradient-text">Experience</span></h2>
+
+        <div class="timeline">
+
+          <!-- Experience 1: AI & ML Internship -->
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <span class="badge info">Internship Experience</span>
+                <h3>AI &amp; ML Internship</h3>
+                <p class="timeline-org">Gyaankool Research Labs</p>
+              </div>
+
+              <ul class="timeline-meta">
+                <li>📍 Bengaluru</li>
+                <li>📅 August 2025 – September 2025</li>
+                <li>🎓 45-Day Onsite Internship</li>
+              </ul>
+
+              <p class="timeline-desc">
+                Training experience in Python programming and Artificial Intelligence &amp; Machine
+                Learning fundamentals, with practical programming exercises using Google Colab.
+              </p>
+
+              <div class="timeline-foot">
+                <span class="cert-note">Certificate: Available</span>
+                <a href="Gyankool certificate .pdf" class="btn btn-primary" target="_blank" rel="noopener">View Internship Certificate</a>
+              </div>
+            </div>
           </article>
+
+          <!-- Experience 2: Python Full Stack with Generative AI -->
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <span class="badge progress">ONGOING</span>
+                <h3>Python Full Stack Development with Generative AI</h3>
+                <p class="timeline-org">Dhee Coding Lab</p>
+              </div>
+
+              <ul class="timeline-meta">
+                <li>📍 Bengaluru</li>
+                <li>📅 October 2026 – Present</li>
+                <li>🎓 6-Month Onsite Training Program</li>
+              </ul>
+
+              <p class="timeline-desc">
+                Currently undergoing hands-on training in Python Full Stack Development
+                integrated with Generative AI.
+              </p>
+
+              <p class="timeline-label">Technologies in my training</p>
+              <div class="tags">
+                <span class="learning">Python</span>
+                <span class="learning">HTML</span>
+                <span class="learning">CSS</span>
+                <span class="learning">JavaScript</span>
+                <span class="learning">SQL</span>
+                <span class="learning">Django</span>
+                <span class="learning">Generative AI</span>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -138,7 +229,6 @@
         <div class="filters reveal">
           <button class="filter-btn active" data-filter="all">All</button>
           <button class="filter-btn" data-filter="frontend">Frontend</button>
-          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
         </div>
 
         <div class="projects-grid">
@@ -157,18 +247,17 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="fullstack">
+          <article class="project-card reveal" data-category="frontend">
             <div class="project-top">
-              <span class="badge progress">In Progress</span>
-              <h3>Expense Tracker</h3>
+              <span class="badge done">Completed</span>
+              <h3>Student Study Planner</h3>
             </div>
             <p>
-              A full stack app to add, edit and delete expenses, filter by category
-              and see spending charts. Python backend with a SQLite database.
+              A web app to help students plan and organize their study schedule.
             </p>
-            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>SQL</span></div>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
             <div class="project-links">
-              <a href="https://github.com/tarunyr0000" target="_blank" rel="noopener">GitHub →</a>
+              <a href="https://github.com/tarunyr0000/student-study-planner" target="_blank" rel="noopener">GitHub →</a>
             </div>
           </article>
         </div>
